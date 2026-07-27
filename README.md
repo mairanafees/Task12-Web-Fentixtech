@@ -39,45 +39,15 @@ src/
 ├── index.css
 └── main.jsx
 
-## 🚀 Installation & Setup
-
-1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
-```
-
-2. Navigate to the project folder
-
-```bash
-cd weather-app
-```
-
-3. Install dependencies
-
-```bash
-npm install
-```
-
-4. Start the development server
-
-```bash
-npm run dev
-```
-
-5. Open your browser and visit
-
-```bash
-http://localhost:5173
-```
 
 ## 📸 Screenshots
-
-Add project screenshots here.
+<img width="841" height="748" alt="image" src="https://github.com/user-attachments/assets/b45cbdc2-03e8-4b71-b32d-8571a5886a94" />
+<img width="819" height="788" alt="image" src="https://github.com/user-attachments/assets/e7175c6a-52a2-4da1-bbcc-e9dc75bedb7e" />
+<img width="826" height="315" alt="image" src="https://github.com/user-attachments/assets/f6ec705e-5287-448f-93ff-110e13f17206" />
 
 ## 🌐 Live Demo
 
-Live Link: YOUR_DEPLOYMENT_LINK
+🔗 Live Link: task12-web-fentixtech.vercel.app
 
 ## 📚 Learning Outcomes
 
