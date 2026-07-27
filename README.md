@@ -64,4 +64,4 @@ Through this project, I practiced:
 
 Maira Nafees
 
-Frontend Development Intern — FentixTech
+Website Development Intern — FentixTech
